@@ -1,0 +1,668 @@
+-----------------------------------------------------
+-----------------------------------------------------
+Test file: resources/links.txt 
+
+NOTES: Testing adding and removing items from back 
+       and forward stacks.
+-----------------------------------------------------
+
+At line #1: link www.google.com
+Current Link: www.google.com
+
+Back with 0 links:
+[ ]
+
+Forward with 0 links:
+[ ]
+
+
+At line #2: link news.google.com
+Current Link: news.google.com
+
+Back with 1 link:
+[www.google.com]
+
+Forward with 0 links:
+[ ]
+
+
+At line #3: link www.educationnews.org
+Current Link: www.educationnews.org
+
+Back with 2 links:
+[news.google.com, www.google.com]
+
+Forward with 0 links:
+[ ]
+
+
+At line #4: link www.nytimes.com
+Current Link: www.nytimes.com
+
+Back with 3 links:
+[www.educationnews.org, news.google.com, www.google.com]
+
+Forward with 0 links:
+[ ]
+
+
+At line #5: link www.nytimes.com/pages/education
+Current Link: www.nytimes.com/pages/education
+
+Back with 4 links:
+[www.nytimes.com, www.educationnews.org, news.google.com, www.google.com]
+
+Forward with 0 links:
+[ ]
+
+
+At line #6: back
+Current Link: www.nytimes.com
+
+Back with 3 links:
+[www.educationnews.org, news.google.com, www.google.com]
+
+Forward with 1 link:
+[www.nytimes.com/pages/education]
+
+
+At line #7: back
+Current Link: www.educationnews.org
+
+Back with 2 links:
+[news.google.com, www.google.com]
+
+Forward with 2 links:
+[www.nytimes.com, www.nytimes.com/pages/education]
+
+
+At line #8: back
+Current Link: news.google.com
+
+Back with 1 link:
+[www.google.com]
+
+Forward with 3 links:
+[www.educationnews.org, www.nytimes.com, www.nytimes.com/pages/education]
+
+
+At line #9: link www.technologyreview.com
+Current Link: www.technologyreview.com
+
+Back with 2 links:
+[news.google.com, www.google.com]
+
+Forward with 0 links:
+[ ]
+
+
+At line #10: back
+Current Link: news.google.com
+
+Back with 1 link:
+[www.google.com]
+
+Forward with 1 link:
+[www.technologyreview.com]
+
+
+At line #11: link www.techtimes.com
+Current Link: www.techtimes.com
+
+Back with 2 links:
+[news.google.com, www.google.com]
+
+Forward with 0 links:
+[ ]
+
+
+At line #12: link www.techtimes.com/biztech
+Current Link: www.techtimes.com/biztech
+
+Back with 3 links:
+[www.techtimes.com, news.google.com, www.google.com]
+
+Forward with 0 links:
+[ ]
+
+
+At line #13: link www.techtimes.com/articles/27723/20150122/tips-for-learning-java.htm
+Current Link: www.techtimes.com/articles/27723/20150122/tips-for-learning-java.htm
+
+Back with 4 links:
+[www.techtimes.com/biztech, www.techtimes.com, news.google.com, www.google.com]
+
+Forward with 0 links:
+[ ]
+
+
+At line #14: back
+Current Link: www.techtimes.com/biztech
+
+Back with 3 links:
+[www.techtimes.com, news.google.com, www.google.com]
+
+Forward with 1 link:
+[www.techtimes.com/articles/27723/20150122/tips-for-learning-java.htm]
+
+
+At line #15: back
+Current Link: www.techtimes.com
+
+Back with 2 links:
+[news.google.com, www.google.com]
+
+Forward with 2 links:
+[www.techtimes.com/biztech, www.techtimes.com/articles/27723/20150122/tips-for-learning-java.htm]
+At line #16: forward
+Current Link: www.techtimes.com/biztech
+
+BackLinks with 3 links:
+ [www.techtimes.com, news.google.com, www.google.com]
+
+ForwardLinks with 1 links:
+ [www.techtimes.com/articles/27723/20150122/tips-for-learning-java.htm]
+
+
+At line #17: forward
+Current Link: www.techtimes.com/articles/27723/20150122/tips-for-learning-java.htm
+
+BackLinks with 4 links:
+ [www.techtimes.com/biztech, www.techtimes.com, news.google.com, www.google.com]
+
+ForwardLinks with 0 links:
+ []
+
+
+At line #18: link www.java.com/en/java_in_action/alice.jsp
+Current Link: www.java.com/en/java_in_action/alice.jsp
+
+BackLinks with 5 links:
+ [www.techtimes.com/articles/27723/20150122/tips-for-learning-java.htm, www.techtimes.com/biztech, www.techtimes.com, news.google.com, www.google.com]
+
+ForwardLinks with 0 links:
+ []
+
+Link news.foogle.com NOT found
+
+Link www.nytimes.com NOT found
+
+
+At line #21: link www.instructables.com
+Current Link: www.instructables.com
+
+BackLinks with 6 links:
+ [www.java.com/en/java_in_action/alice.jsp, www.techtimes.com/articles/27723/20150122/tips-for-learning-java.htm, www.techtimes.com/biztech, www.techtimes.com, news.google.com, www.google.com]
+
+ForwardLinks with 0 links:
+ []
+
+
+At line #22: link www.ign.com
+Current Link: www.ign.com
+
+BackLinks with 7 links:
+ [www.instructables.com, www.java.com/en/java_in_action/alice.jsp, www.techtimes.com/articles/27723/20150122/tips-for-learning-java.htm, www.techtimes.com/biztech, www.techtimes.com, news.google.com, www.google.com]
+
+ForwardLinks with 0 links:
+ []
+
+
+At line #23: link www.ted.com
+Current Link: www.ted.com
+
+BackLinks with 8 links:
+ [www.ign.com, www.instructables.com, www.java.com/en/java_in_action/alice.jsp, www.techtimes.com/articles/27723/20150122/tips-for-learning-java.htm, www.techtimes.com/biztech, www.techtimes.com, news.google.com, www.google.com]
+
+ForwardLinks with 0 links:
+ []
+
+
+At line #24: back
+Current Link: www.ign.com
+
+BackLinks with 7 links:
+ [www.instructables.com, www.java.com/en/java_in_action/alice.jsp, www.techtimes.com/articles/27723/20150122/tips-for-learning-java.htm, www.techtimes.com/biztech, www.techtimes.com, news.google.com, www.google.com]
+
+ForwardLinks with 1 links:
+ [www.ted.com]
+
+
+At line #25: back
+Current Link: www.instructables.com
+
+BackLinks with 6 links:
+ [www.java.com/en/java_in_action/alice.jsp, www.techtimes.com/articles/27723/20150122/tips-for-learning-java.htm, www.techtimes.com/biztech, www.techtimes.com, news.google.com, www.google.com]
+
+ForwardLinks with 2 links:
+ [www.ign.com, www.ted.com]
+
+Link www.ted.com found
+
+
+At line #27: link www.google.com
+Current Link: www.google.com
+
+BackLinks with 7 links:
+ [www.instructables.com, www.java.com/en/java_in_action/alice.jsp, www.techtimes.com/articles/27723/20150122/tips-for-learning-java.htm, www.techtimes.com/biztech, www.techtimes.com, news.google.com, www.google.com]
+
+ForwardLinks with 0 links:
+ []
+
+Link www.ted.com NOT found
+
+
+
+At the end of test file resources/links.txt
+Current Link: www.google.com
+
+BackLinks with 7 links:
+ [www.instructables.com, www.java.com/en/java_in_action/alice.jsp, www.techtimes.com/articles/27723/20150122/tips-for-learning-java.htm, www.techtimes.com/biztech, www.techtimes.com, news.google.com, www.google.com]
+
+ForwardLinks with 0 links:
+ []
+
+Done with BrowserNavigation.
+
+
+---------------------------------------------------
+---------------------------------------------------
+Test file: resources/popEmptyStackOfLinks.txt 
+
+NOTES: Testing attempts to remove item from empty Back stack.
+---------------------------------------------------
+
+At line #1: link www.google.com
+Current Link: www.google.com
+
+Back with 0 links:
+[ ]
+
+Forward with 0 links:
+[ ]
+
+
+At line #2: link news.google.com
+Current Link: news.google.com
+
+Back with 1 link:
+[www.google.com]
+
+Forward with 0 links:
+[ ]
+
+
+At line #3: link www.educationnews.org
+Current Link: www.educationnews.org
+
+Back with 2 links:
+[news.google.com, www.google.com]
+
+Forward with 0 links:
+[ ]
+
+
+At line #4: link www.nytimes.com
+Current Link: www.nytimes.com
+
+Back with 3 links:
+[www.educationnews.org, news.google.com, www.google.com]
+
+Forward with 0 links:
+[ ]
+
+
+At line #5: link www.nytimes.com/pages/education
+Current Link: www.nytimes.com/pages/education
+
+Back with 4 links:
+[www.nytimes.com, www.educationnews.org, news.google.com, www.google.com]
+
+Forward with 0 links:
+[ ]
+
+
+At line #6: back
+Current Link: www.nytimes.com
+
+Back with 3 links:
+[www.educationnews.org, news.google.com, www.google.com]
+
+Forward with 1 link:
+[www.nytimes.com/pages/education]
+
+
+At line #7: back
+Current Link: www.educationnews.org
+
+Back with 2 links:
+[news.google.com, www.google.com]
+
+Forward with 2 links:
+[www.nytimes.com, www.nytimes.com/pages/education]
+
+
+At line #8: back
+Current Link: news.google.com
+
+Back with 1 link:
+[www.google.com]
+
+Forward with 3 links:
+[www.educationnews.org, www.nytimes.com, www.nytimes.com/pages/education]
+
+
+At line #9: back
+Current Link: www.google.com
+
+Back with 0 links:
+[ ]
+
+Forward with 4 links:
+[news.google.com, www.educationnews.org, www.nytimes.com, www.nytimes.com/pages/education]
+
+WARNING! No back links left.
+
+
+At line #10: back
+Current Link: www.google.com
+
+Back with 0 links:
+[ ]
+
+Forward with 4 links:
+[news.google.com, www.educationnews.org, www.nytimes.com, www.nytimes.com/pages/education]
+
+WARNING! No back links left.
+
+
+At line #11: back
+Current Link: www.google.com
+
+Back with 0 links:
+[ ]
+
+Forward with 4 links:
+[news.google.com, www.educationnews.org, www.nytimes.com, www.nytimes.com/pages/education]
+
+
+
+At the end of test file resources/popEmptyStackOfLinks.txt
+Current Link: www.google.com
+
+Back with 0 links:
+[ ]
+
+Forward with 4 links:
+[news.google.com, www.educationnews.org, www.nytimes.com, www.nytimes.com/pages/education]
+
+Done with BrowserNavigation.
+
+
+---------------------------------------------------
+---------------------------------------------------
+Test file: resources/inputFile03.txt 
+
+NOTES: Testing adding and removing items from back
+              and forward stacks(My links).
+---------------------------------------------------
+
+At line #1: link https://ya.ru/
+Current Link: https://ya.ru/
+
+BackLinks with 0 links:
+ []
+
+ForwardLinks with 0 links:
+ []
+
+
+At line #2: link https://foothill.edu/
+Current Link: https://foothill.edu/
+
+BackLinks with 1 links:
+ [https://ya.ru/]
+
+ForwardLinks with 0 links:
+ []
+
+
+At line #3: link https://www.youtube.com/
+Current Link: https://www.youtube.com/
+
+BackLinks with 2 links:
+ [https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 0 links:
+ []
+
+
+At line #4: link www.nytimes.com
+Current Link: www.nytimes.com
+
+BackLinks with 3 links:
+ [https://www.youtube.com/, https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 0 links:
+ []
+
+
+At line #5: link https://www.netflix.com/browse
+Current Link: https://www.netflix.com/browse
+
+BackLinks with 4 links:
+ [www.nytimes.com, https://www.youtube.com/, https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 0 links:
+ []
+
+
+At line #6: back
+Current Link: www.nytimes.com
+
+BackLinks with 3 links:
+ [https://www.youtube.com/, https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 1 links:
+ [https://www.netflix.com/browse]
+
+
+At line #7: back
+Current Link: https://www.youtube.com/
+
+BackLinks with 2 links:
+ [https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 2 links:
+ [www.nytimes.com, https://www.netflix.com/browse]
+
+
+At line #8: back
+Current Link: https://foothill.edu/
+
+BackLinks with 1 links:
+ [https://ya.ru/]
+
+ForwardLinks with 3 links:
+ [https://www.youtube.com/, www.nytimes.com, https://www.netflix.com/browse]
+
+
+At line #9: link https://www.deepl.com/translator
+Current Link: https://www.deepl.com/translator
+
+BackLinks with 2 links:
+ [https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 0 links:
+ []
+
+
+At line #10: back
+Current Link: https://foothill.edu/
+
+BackLinks with 1 links:
+ [https://ya.ru/]
+
+ForwardLinks with 1 links:
+ [https://www.deepl.com/translator]
+
+
+At line #11: link https://www.desmos.com/
+Current Link: https://www.desmos.com/
+
+BackLinks with 2 links:
+ [https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 0 links:
+ []
+
+
+At line #12: link https://socialsci.libretexts.org/Bookshelves/Ethnic_Studies/
+Current Link: https://socialsci.libretexts.org/Bookshelves/Ethnic_Studies/
+
+BackLinks with 3 links:
+ [https://www.desmos.com/, https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 0 links:
+ []
+
+
+At line #13: link https://beginnersbook.com/
+Current Link: https://beginnersbook.com/
+
+BackLinks with 4 links:
+ [https://socialsci.libretexts.org/Bookshelves/Ethnic_Studies/, https://www.desmos.com/, https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 0 links:
+ []
+
+
+At line #14: back
+Current Link: https://socialsci.libretexts.org/Bookshelves/Ethnic_Studies/
+
+BackLinks with 3 links:
+ [https://www.desmos.com/, https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 1 links:
+ [https://beginnersbook.com/]
+
+
+At line #15: back
+Current Link: https://www.desmos.com/
+
+BackLinks with 2 links:
+ [https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 2 links:
+ [https://socialsci.libretexts.org/Bookshelves/Ethnic_Studies/, https://beginnersbook.com/]
+
+
+At line #16: forward
+Current Link: https://socialsci.libretexts.org/Bookshelves/Ethnic_Studies/
+
+BackLinks with 3 links:
+ [https://www.desmos.com/, https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 1 links:
+ [https://beginnersbook.com/]
+
+
+At line #17: forward
+Current Link: https://beginnersbook.com/
+
+BackLinks with 4 links:
+ [https://socialsci.libretexts.org/Bookshelves/Ethnic_Studies/, https://www.desmos.com/, https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 0 links:
+ []
+
+
+At line #18: link https://geocult.ru/
+Current Link: https://geocult.ru/
+
+BackLinks with 5 links:
+ [https://beginnersbook.com/, https://socialsci.libretexts.org/Bookshelves/Ethnic_Studies/, https://www.desmos.com/, https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 0 links:
+ []
+
+Link https://www.msn.com/ NOT found
+
+Link https://www.instagram.com/ NOT found
+
+
+At line #21: link https://www.facebook.com/
+Current Link: https://www.facebook.com/
+
+BackLinks with 6 links:
+ [https://geocult.ru/, https://beginnersbook.com/, https://socialsci.libretexts.org/Bookshelves/Ethnic_Studies/, https://www.desmos.com/, https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 0 links:
+ []
+
+
+At line #22: link https://apps.apple.com/
+Current Link: https://apps.apple.com/
+
+BackLinks with 7 links:
+ [https://www.facebook.com/, https://geocult.ru/, https://beginnersbook.com/, https://socialsci.libretexts.org/Bookshelves/Ethnic_Studies/, https://www.desmos.com/, https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 0 links:
+ []
+
+
+At line #23: link https://en.wikipedia.org/wiki/Facebook
+Current Link: https://en.wikipedia.org/wiki/Facebook
+
+BackLinks with 8 links:
+ [https://apps.apple.com/, https://www.facebook.com/, https://geocult.ru/, https://beginnersbook.com/, https://socialsci.libretexts.org/Bookshelves/Ethnic_Studies/, https://www.desmos.com/, https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 0 links:
+ []
+
+
+At line #24: back
+Current Link: https://apps.apple.com/
+
+BackLinks with 7 links:
+ [https://www.facebook.com/, https://geocult.ru/, https://beginnersbook.com/, https://socialsci.libretexts.org/Bookshelves/Ethnic_Studies/, https://www.desmos.com/, https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 1 links:
+ [https://en.wikipedia.org/wiki/Facebook]
+
+
+At line #25: back
+Current Link: https://www.facebook.com/
+
+BackLinks with 6 links:
+ [https://geocult.ru/, https://beginnersbook.com/, https://socialsci.libretexts.org/Bookshelves/Ethnic_Studies/, https://www.desmos.com/, https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 2 links:
+ [https://apps.apple.com/, https://en.wikipedia.org/wiki/Facebook]
+
+Link https://school39.ru/ NOT found
+
+
+At line #27: link www.google.com
+Current Link: www.google.com
+
+BackLinks with 7 links:
+ [https://www.facebook.com/, https://geocult.ru/, https://beginnersbook.com/, https://socialsci.libretexts.org/Bookshelves/Ethnic_Studies/, https://www.desmos.com/, https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 0 links:
+ []
+
+Link www.ted.com NOT found
+
+
+
+At the end of test file resources/inputFile03.txt
+Current Link: www.google.com
+
+BackLinks with 7 links:
+ [https://www.facebook.com/, https://geocult.ru/, https://beginnersbook.com/, https://socialsci.libretexts.org/Bookshelves/Ethnic_Studies/, https://www.desmos.com/, https://foothill.edu/, https://ya.ru/]
+
+ForwardLinks with 0 links:
+ []
+
+Done with BrowserNavigation.

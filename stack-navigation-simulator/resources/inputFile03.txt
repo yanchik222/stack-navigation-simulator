@@ -1,0 +1,28 @@
+link https://ya.ru/
+link https://foothill.edu/
+link https://www.youtube.com/
+link www.nytimes.com
+link https://www.netflix.com/browse
+back
+back
+back
+link https://www.deepl.com/translator
+back
+link https://www.desmos.com/
+link https://socialsci.libretexts.org/Bookshelves/Ethnic_Studies/
+link https://beginnersbook.com/
+back
+back
+forward
+forward
+link https://geocult.ru/
+contains https://www.msn.com/
+contains https://www.instagram.com/
+link https://www.facebook.com/
+link https://apps.apple.com/
+link https://en.wikipedia.org/wiki/Facebook
+back
+back
+contains https://school39.ru/
+link www.google.com
+contains www.ted.com
